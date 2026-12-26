@@ -20,13 +20,12 @@
 |---|---|
 | 📦 **Instalar** | Estádios em .zip, .7z, .rar ou pasta |
 | 🗺️ **Mapas** | Ajuda a preencher o `map_teams.txt`, com backup |
-| ♻️ **Lixeira** | Restaure estádios excluídos |
 | 🌍 **Comunidade** | Compartilhe publicações |
 
 ## 🚀 Como instalar
 
 1. Clique em **Baixar para Windows** e baixe o arquivo `NCZ-Stadium-Manager.zip`.
-2. Extraia **tudo** em uma pasta, como Documentos.
+2. Extraia **tudo**.
 3. Abra `NCZ Stadium Manager.exe`.
 
 > [!NOTE]
