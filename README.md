@@ -57,7 +57,7 @@ Chave Pix (use o botão de copiar):
 > Se o Windows mostrar um aviso e você confiar no arquivo, clique em **Mais informações → Executar assim mesmo**.
 
 > [!TIP]
-> Antes de usar no seu jogo, faça um **bachup** do map_teams.txt, mat_finals.txt e map_competitions.txt.
+> Antes de usar no seu jogo, faça um **backup** do map_teams.txt, mat_finals.txt e map_competitions.txt.
 
 ---
 
